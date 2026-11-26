@@ -3639,7 +3639,7 @@ function generateOfficialInvoicePDF(data) {
   // 2. Tarjeta Izquierda: DATOS DEL EMISOR (CARLOS ANDRES LOPEZ)
   doc.setDrawColor(203, 213, 225);
   doc.setFillColor(248, 250, 252);
-  doc.roundedRect(14, 37, 88, 38, 2.5, 2.5, 'FD');
+  doc.roundedRect(14, 37, 88, 50, 2.5, 2.5, 'FD');
 
   doc.setTextColor(0, 93, 170);
   doc.setFont('helvetica', 'bold');
@@ -3656,11 +3656,13 @@ function generateOfficialInvoicePDF(data) {
   doc.text('NIF: Y7321814P', 18, 57);
   doc.text('Teléfono: +34 692 264 152', 18, 63);
   doc.text('Email: admon@mygtransporteylogistica.com', 18, 69);
+  doc.text('Dirección: Calle Valladolid 12', 18, 75);
+  doc.text('Noves, Toledo, CP 45519', 18, 81);
 
   // 3. Tarjeta Derecha: DATOS DEL CLIENTE Y FACTURA
   doc.setDrawColor(203, 213, 225);
   doc.setFillColor(248, 250, 252);
-  doc.roundedRect(108, 37, 88, 38, 2.5, 2.5, 'FD');
+  doc.roundedRect(108, 37, 88, 50, 2.5, 2.5, 'FD');
 
   doc.setTextColor(0, 93, 170);
   doc.setFont('helvetica', 'bold');
@@ -3692,7 +3694,7 @@ function generateOfficialInvoicePDF(data) {
   });
 
   doc.autoTable({
-    startY: 80,
+    startY: 92,
     head: [['SERVICIOS PRESTADOS', 'CANTIDAD', 'PRECIO', 'TOTAL']],
     body: tableRows,
     headStyles: {
